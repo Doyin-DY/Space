@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&display=swap");
-
+@import url('https://fonts.googleapis.com/css2?family=Bellefair&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -9,17 +9,26 @@
 *::before,
 *::after {
   transition: all 0.35s ease-in-out;
-  font-family: "Barlow Condensed", sans-serif;
-  
-}
-  @layer utilities {
-    html,
-    body {
-      overflow-x: hidden;
-      overflow-y: hidden;
-    }
 
-    .shad {
-      box-shadow: 4px 2px 16px -2px #1c64f24d;
-    }
+}
+
+@layer utilities {
+
+  html,
+  body {
+    overflow-x: hidden;
+    overflow-y: hidden;
   }
+
+  .font-sans {
+    font-family: "Barlow Condensed", sans-serif;
+  }
+
+  .font-bellefair {
+    font-family: "Bellefair", serif;
+  }
+
+  .shad {
+    box-shadow: 4px 2px 16px -2px #1c64f24d;
+  }
+}

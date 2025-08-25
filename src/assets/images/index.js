@@ -15,6 +15,13 @@ import image_douglas_hurley from "./image_douglas_hurley.png";
 import image_victor_glover from "./image_victor_glover.png";
 import image_anousheh_ansari from "./image_anousheh_ansari.png"
 import image_mark_shuttleworth from "./image_mark_shuttleworth.png"
+import image_mars from "./image_mars.png"
+import image_moon from "./image_moon.png"
+import image_europa from "./image_europa.png"
+import image_titan from "./image_titan.png"
+import image_launch from "./image_launch_vehicle_portrait.jpg"
+import image_space from "./image_space_capsule_portrait.jpg"
+import image_spaceport from "./image_spaceport_portrait.jpg"
 
 
 
@@ -36,4 +43,11 @@ export {
     image_victor_glover,
     image_mark_shuttleworth,
     favicon_32x32,
+    image_mars,
+    image_moon,
+    image_europa,
+    image_titan,
+    image_launch,
+    image_space,
+    image_spaceport,
 }

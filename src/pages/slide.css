@@ -1,0 +1,12 @@
+/* Custom styles for Swiper pagination dots */
+.swiper-pagination-bullet {
+    background-color: #d1d5db; /* Gray color for inactive dots */
+    opacity: 0.5;
+    width: 14px;
+    height: 14px;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #ffffff; /* Blue color for the active dot */
+    opacity: 1;
+}

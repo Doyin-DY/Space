@@ -1,0 +1,92 @@
+import React, { useEffect, useState } from 'react'
+import { background_technology_desktop, background_technology_mobile, image_launch, image_space, image_spaceport } from '../assets/images';
+import Header from '../components/Header';
+
+export default function Technology() {
+
+    const technologies = {
+        launchVehicle: {
+            name: "Launch Vehicle",
+            description:
+                "A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a payload from Earth's surface to space...",
+            image: image_launch,
+        },
+        spaceport: {
+            name: "Spaceport",
+            description:
+                "A spaceport or cosmodrome is a site for launching or receiving spacecraft...",
+            image: image_spaceport
+        },
+        capsule: {
+            name: "Space Capsule",
+            description:
+                "A space capsule is an often-crewed spacecraft that uses a blunt-body re-entry capsule...",
+            image: image_space,
+        },
+    };
+
+    const [currentTech, setCurrentTech] = useState("launchVehicle");
+
+    const [backgroundImage, setBackgroundImage] = useState(background_technology_desktop)
+
+    useEffect(() => {
+        const updateBackgroundImage = () => {
+            setBackgroundImage(window.innerWidth < 768 ? background_technology_mobile : background_technology_desktop);
+        }
+        updateBackgroundImage();
+        window.addEventListener('resize', updateBackgroundImage);
+
+        return () => window.removeEventListener('resize', updateBackgroundImage);
+    }, [])
+
+    return (
+        <div className='h-screen bg-cover p-0' style={{ backgroundImage: `url(${backgroundImage})` }}>
+            <Header />
+            <div className='flex justify-center md:justify-start z-0 gap-7 md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'>
+                <p className='text-gray-500 md:text-[1.4rem] text-[26px] font-thin font-sans'>03</p><p className='text-white  md:text-2xl text-[26px] font-thin font-sans tracking-widest'>SPACE LAUNCH 101</p>
+            </div>
+            <div className="md:flex grid md:justify-between justify-items-center  md:ml-[12.5rem] text-white">
+                {/* Navigation and Text Section */}
+                <div className='md:mt-[6rem] mt-4 md:gap-12 gap-4 md:flex grid justify-items-center'>
+                    {/* Navigation Buttons */}
+                    <div className="md:grid flex gap-6">
+                        {Object.keys(technologies).map((key, index) => (
+                            <button
+                                key={key}
+                                onClick={() => setCurrentTech(key)}
+                                className={`w-14 h-14 rounded-full border border-white flex items-center justify-center text-xl font-bold transition duration-300
+              ${currentTech === key
+                                        ? "bg-white text-black"
+                                        : "bg-transparent text-white hover:bg-white/20"
+                                    }`}
+                            >
+                                {index + 1}
+                            </button>
+                        ))}
+                    </div>
+                    {/* Text Section */}
+                    <div className="md:w-[28rem] md:text-left text-center">
+                        <p className="uppercase tracking-widest text-gray-400 text-sm mb-2">
+                            The Terminology…
+                        </p>
+                        <h2 className="text-4xl lg:text-5xl font-serif uppercase mb-4">
+                            {technologies[currentTech].name}
+                        </h2>
+                        <p className="text-gray-300 leading-relaxed">
+                            {technologies[currentTech].description}
+                        </p>
+                    </div>
+                </div>
+
+                {/* Image */}
+                <div className="flex justify-end h-[21rem] mt-6">
+                    <img
+                        src={technologies[currentTech].image}
+                        alt={technologies[currentTech].name}
+                        className=" object-cover"
+                    />
+                </div>
+            </div>
+        </div>
+    )
+}
