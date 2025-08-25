@@ -54,7 +54,7 @@ export default function Technology() {
                             <button
                                 key={key}
                                 onClick={() => setCurrentTech(key)}
-                                className={`w-14 h-14 rounded-full border border-white flex items-center justify-center text-xl font-bold transition duration-300
+                                className={`w-14 h-14 rounded-full border border-white flex items-center justify-center text-xl font-bellefair font-bold transition duration-300
               ${currentTech === key
                                         ? "bg-white text-black"
                                         : "bg-transparent text-white hover:bg-white/20"
@@ -66,13 +66,13 @@ export default function Technology() {
                     </div>
                     {/* Text Section */}
                     <div className="md:w-[28rem] md:text-left text-center">
-                        <p className="uppercase tracking-widest text-gray-400 text-sm mb-2">
+                        <p className="uppercase font-sans tracking-widest text-gray-400 text-sm mb-2">
                             The Terminology…
                         </p>
-                        <h2 className="text-4xl lg:text-5xl font-serif uppercase mb-4">
+                        <h2 className="text-4xl font-bellefair lg:text-5xl font-serif uppercase mb-4">
                             {technologies[currentTech].name}
                         </h2>
-                        <p className="text-gray-300 leading-relaxed">
+                        <p className="text-gray-300 font-thin leading-relaxed">
                             {technologies[currentTech].description}
                         </p>
                     </div>
