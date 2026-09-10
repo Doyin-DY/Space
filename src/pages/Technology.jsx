@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { background_technology_desktop, background_technology_mobile, image_launch, image_space, image_spaceport } from '../assets/images';
 import Header from '../components/Header';
 

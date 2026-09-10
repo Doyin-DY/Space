@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { background_destination_desktop, background_destination_mobile, image_europa, image_mars, image_moon, image_titan } from '../assets/images';
 import Header from '../components/Header';
 
