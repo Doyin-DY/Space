@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom';
 import { navLinks } from '../data/navLinks';
 
@@ -13,8 +13,8 @@ export default function Header() {
     }, [location.pathname]);
 
     return (
-        <header className='md:flex relative md:pt-10 md:place-items-center '>
-            <div className=' ml-[2.5rem] mt-[3rem] md:flex absolute md:pl-9 md:mt-0 mx-auto'>
+        <header className='site-header md:flex relative md:pt-10 md:place-items-center '>
+            <div className='site-logo ml-[2.5rem] mt-[3rem] md:flex absolute md:pl-9 md:mt-0 mx-auto'>
                 <Link to={"/"}>
                     <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48">
                         <g fill="none" fillRule="evenodd">
@@ -27,9 +27,9 @@ export default function Header() {
                 </Link>
             </div>
 
-            <hr className=' md:border-t border-t-0 md:border-gray-300 md:min-w-[27rem] md:ml-[9rem] md:translate-x-16 md:z-50' />
+            <hr className='site-header-rule md:border-t border-t-0 md:border-gray-300 md:min-w-[27rem] md:ml-[9rem] md:translate-x-16 md:z-50' />
 
-            <nav className={`flex flex-col flex-wrap md:flex-nowrap md:flex-shrink-0 md:flex-row md:justify-content-center  md:place-content-center md:justify-evenly md:pr-32 md:pl-20 md:ml-8 md:z-10 bg-white bg-opacity-5 backdrop-blur-md md:flex-1 md:h-[6rem] md:pt-0 md:static ${navShow ? "left-0" : "left-[100vw]"} h-screen w-full ml-[7rem] gap-7 pl-10 pt-[9rem] z-50 absolute `}>
+            <nav className={`site-nav flex flex-col flex-wrap md:flex-nowrap md:flex-shrink-0 md:flex-row md:justify-content-center  md:place-content-center md:justify-evenly md:pr-32 md:pl-20 md:ml-8 md:z-10 bg-white bg-opacity-5 backdrop-blur-md md:flex-1 md:h-[6rem] md:pt-0 md:static ${navShow ? "left-0" : "left-[100vw]"} h-screen w-full ml-[7rem] gap-7 pl-10 pt-[9rem] z-50 absolute `}>
                 {navLinks.map((data) => {
                     const isActive = location.pathname === data.url;
 

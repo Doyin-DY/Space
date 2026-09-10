@@ -49,13 +49,13 @@ export default function Destination() {
     const [currentDestination, setCurrentDestination] = useState("moon");
 
     return (
-        <div className='h-screen bg-cover' style={{ backgroundImage: `url(${backgroundImage})` }}>
+        <div className='page-root destination-page h-screen bg-cover' style={{ backgroundImage: `url(${backgroundImage})` }}>
             <Header />
             <div className='flex justify-center md:justify-start z-0 gap-7 md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'>
                 <p className='text-gray-500 md:text-[1.4rem] text-[26px] font-thin font-sans'>02</p><p className='text-white  md:text-2xl text-[26px] font-thin font-sans tracking-widest'>PICK YOUR DESTINATION</p>
             </div>
 
-            <div className=" md:flex grid md:place-items-start md:ml-[14rem] md:gap-[4rem] z-50 text-white">
+            <div className="destination-content md:flex grid md:place-items-start md:ml-[14rem] md:gap-[4rem] z-50 text-white">
                 <img className='md:scale-[0.65] scale-[0.75]' src={destinations[currentDestination].image} alt="" />
                 
                 <div className=' md:max-w-[28rem] w-screen '>

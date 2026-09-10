@@ -26,10 +26,10 @@ export default function Home() {
 
 
   return (
-    <div className="bg-cover h-screen relative" style={{ backgroundImage: `url(${backgroundImage})`}}>
+    <div className="page-root home-page bg-cover h-screen relative" style={{ backgroundImage: `url(${backgroundImage})`}}>
       <Header />
       <body>
-        <div className='md:flex grid place-content-center  md:justify-between justify-items-center md:mx-10 md:mt-36 md:gap-28 gap-14 mt-32'>
+        <div className='home-content md:flex grid place-content-center  md:justify-between justify-items-center md:mx-10 md:mt-36 md:gap-28 gap-14 mt-32'>
           <div className=' md:max-w-[25rem] max-w-[20rem] md:ml-40'>
             <h3 className='text-white tracking-[0.4rem] font-[0.5px] font-sans md:text-2xl text-sm md:text-start text-center'>SO, YOU WANT TO TRAVEL TO</h3>
             <h1 className='text-white md:text-[6rem] tracking-[1rem] md:text-start text-center font-bellefair font-thin text-[4rem]'>SPACE</h1>

@@ -40,12 +40,12 @@ export default function Technology() {
     }, [])
 
     return (
-        <div className='h-screen bg-cover p-0' style={{ backgroundImage: `url(${backgroundImage})` }}>
+        <div className='page-root technology-page h-screen bg-cover p-0' style={{ backgroundImage: `url(${backgroundImage})` }}>
             <Header />
             <div className='flex justify-center md:justify-start z-0 gap-7 md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'>
                 <p className='text-gray-500 md:text-[1.4rem] text-[26px] font-thin font-sans'>03</p><p className='text-white  md:text-2xl text-[26px] font-thin font-sans tracking-widest'>SPACE LAUNCH 101</p>
             </div>
-            <div className="md:flex grid md:justify-between justify-items-center  md:ml-[12.5rem] text-white">
+            <div className="technology-content md:flex grid md:justify-between justify-items-center  md:ml-[12.5rem] text-white">
                 {/* Navigation and Text Section */}
                 <div className='md:mt-[6rem] mt-4 md:gap-12 gap-4 md:flex grid justify-items-center'>
                     {/* Navigation Buttons */}

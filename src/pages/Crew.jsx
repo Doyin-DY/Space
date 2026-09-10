@@ -26,7 +26,7 @@ export default function Crew() {
     }, [])
 
     return (
-        <div className='h-screen bg-cover' style={{ backgroundImage: `url(${backgroundImage})` }}>
+        <div className='page-root crew-page h-screen bg-cover' style={{ backgroundImage: `url(${backgroundImage})` }}>
             <Header />
             <div className='flex justify-center md:justify-start z-0 gap-3  md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'><p className='text-gray-500 md:text-[1.4rem] text-[26px] font-thin font-sans'>01</p><p className='text-white  md:text-2xl text-[26px] font-thin font-sans tracking-widest'>MEET THE CREW</p></div>
             <Swiper
@@ -40,7 +40,7 @@ export default function Crew() {
             >
                 <div className=''>
                     <SwiperSlide>
-                        <div className='md:flex grid place-items-center md:place-items-start md:ml-[13rem] m-[2rem] md:m-0 z-50'>
+                        <div className='crew-content md:flex grid place-items-center md:place-items-start md:ml-[13rem] m-[2rem] md:m-0 z-50'>
                             <div className='md:mt-[8rem] mt-0 order-2 md:order-1'>
                                 <p className='text-gray-500 font-bellefair md:text-3xl text-xl tracking-wide font-serif font-thin mb-3 text-center md:text-start'>DEVELOPER</p>
                                 <p className='text-white font-bellefair md:text-[2.5rem] text-[21px] -mt-2 font-serif tracking-[0.5rem] font-thin mb-3 text-center md:text-start'>PROGRAMMER PRAD</p>
