@@ -10,3 +10,15 @@
     background-color: #ffffff; /* Blue color for the active dot */
     opacity: 1;
 }
+@media (max-width: 767px) {
+    /* Swipe on phones; the arrows covered the photos */
+    .crew-page .swiper-button-prev,
+    .crew-page .swiper-button-next {
+        display: none;
+    }
+
+    /* Keep the dots clear of the text */
+    .crew-page .swiper-slide {
+        padding-bottom: 3rem;
+    }
+}

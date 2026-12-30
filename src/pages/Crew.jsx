@@ -26,9 +26,9 @@ export default function Crew() {
     }, [])
 
     return (
-        <div className='page-root crew-page h-screen bg-cover' style={{ backgroundImage: `url(${backgroundImage})` }}>
+        <div className='page-root crew-page min-h-screen bg-cover bg-center' style={{ backgroundImage: `url(${backgroundImage})` }}>
             <Header />
-            <div className='flex justify-center md:justify-start z-0 gap-3  md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'><p className='text-gray-500 md:text-[1.4rem] text-[26px] font-thin font-sans'>01</p><p className='text-white  md:text-2xl text-[26px] font-thin font-sans tracking-widest'>MEET THE CREW</p></div>
+            <div className='flex justify-center md:justify-start z-0 gap-3  md:translate-y-10 md:ml-[13rem] mt-4 md:mt-0'><p className='text-gray-500 md:text-[1.4rem] text-lg font-thin font-sans'>01</p><p className='text-white  md:text-2xl text-lg font-thin font-sans tracking-widest'>MEET THE CREW</p></div>
             <Swiper
                 modules={[Autoplay, Pagination, Scrollbar, A11y, Navigation]}
                 spaceBetween={50}

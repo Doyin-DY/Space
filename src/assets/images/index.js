@@ -22,6 +22,9 @@ import image_titan from "./image_titan.png"
 import image_launch from "./image_launch_vehicle_portrait.jpg"
 import image_space from "./image_space_capsule_portrait.jpg"
 import image_spaceport from "./image_spaceport_portrait.jpg"
+import image_launch_landscape from "./image_launch_vehicle_landscape.jpg"
+import image_space_landscape from "./image_space_capsule_landscape.jpg"
+import image_spaceport_landscape from "./image_spaceport_landscape.jpg"
 
 
 
@@ -50,4 +53,7 @@ export {
     image_launch,
     image_space,
     image_spaceport,
+    image_launch_landscape,
+    image_space_landscape,
+    image_spaceport_landscape,
 }

@@ -17,7 +17,6 @@
   html,
   body {
     overflow-x: hidden;
-    overflow-y: hidden;
   }
 
   .font-sans {
@@ -36,11 +35,6 @@
 /* Keep the desktop composition usable on standard laptop widths as well as
    the larger design reference viewport. */
 @media (min-width: 768px) and (max-width: 1439px) {
-  html,
-  body {
-    overflow-y: auto;
-  }
-
   .page-root {
     min-height: 100svh;
     height: auto;

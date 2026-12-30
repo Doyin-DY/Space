@@ -29,16 +29,18 @@ export default function Header() {
 
             <hr className='site-header-rule md:border-t border-t-0 md:border-gray-300 md:min-w-[27rem] md:ml-[9rem] md:translate-x-16 md:z-50' />
 
-            <nav className={`site-nav flex flex-col flex-wrap md:flex-nowrap md:flex-shrink-0 md:flex-row md:justify-content-center  md:place-content-center md:justify-evenly md:pr-32 md:pl-20 md:ml-8 md:z-10 bg-white bg-opacity-5 backdrop-blur-md md:flex-1 md:h-[6rem] md:pt-0 md:static ${navShow ? "left-0" : "left-[100vw]"} h-screen w-full ml-[7rem] gap-7 pl-10 pt-[9rem] z-50 absolute `}>
+            <nav className={`site-nav flex flex-col flex-wrap md:flex-nowrap md:flex-shrink-0 md:flex-row md:justify-content-center  md:place-content-center md:justify-evenly md:pr-32 md:pl-20 md:ml-8 md:z-10 bg-white bg-opacity-5 backdrop-blur-md md:flex-1 md:h-[6rem] md:pt-0 md:static ${navShow ? "translate-x-0" : "translate-x-full invisible"} md:translate-x-0 md:visible fixed top-0 right-0 h-dvh w-[70vw] max-w-xs md:h-[6rem] md:w-auto md:max-w-none gap-7 pl-10 pt-[9rem] z-50 `}>
                 {navLinks.map((data) => {
                     const isActive = location.pathname === data.url;
 
                     return (
                         <Link
                             key={data.id}
+                            onClick={() => setNavShow(false)}
+                            aria-current={isActive ? "page" : undefined}
                             to={data.url}
                             className={`text-white z-50 text-base font-sans font-normal relative tracking-widest md:py-9 
-                                ${isActive ? "md:underline md:underline-offset-[2.4rem] md:decoration-2" : ""}`}
+                                ${isActive ? "underline underline-offset-8 decoration-2 md:underline-offset-[2.4rem]" : ""}`}
                         >
                             {data.name}
                         </Link>
@@ -46,7 +48,7 @@ export default function Header() {
                 })}
 
                 {/* Mobile close button */}
-                <div onClick={() => setNavShow(false)} className='md:hidden absolute top-[3.6rem] left-[16rem]'>
+                <div onClick={() => setNavShow(false)} className='md:hidden absolute top-[3.6rem] right-[2.5rem]'>
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="21">
                         <g fill="#D0D6F9" fillRule="evenodd">
                             <path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076z" />
